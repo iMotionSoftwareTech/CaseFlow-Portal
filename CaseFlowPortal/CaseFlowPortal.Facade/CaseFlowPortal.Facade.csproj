@@ -10,7 +10,7 @@
 
   <ItemGroup>
     <Folder Include="Interfaces\" />
-    <Folder Include="Facades\" />
+    <Folder Include="Interfaces\" />
   </ItemGroup>
 
   <ItemGroup>
