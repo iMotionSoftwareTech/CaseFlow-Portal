@@ -8,14 +8,14 @@ bin-release/
 .settings/
 
 # Executables
-*.swf
-*.air
-*.ipa
-*.apk
+
+
 
 # Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
 # should NOT be excluded as they contain compiler settings and other important
 # information for Eclipse / Flash Builder.
 /CaseFlowPortal/.vs/CaseFlowPortal
-/CaseFlowPortal/CaseFlowPortal/wwwroot
 /CaseFlowPortal/CaseFlowPortal/appsettings.Development.json
+/CaseFlowPortal/.vs/ProjectEvaluation/caseflowportal.strings.v9.bin
+/CaseFlowPortal/.vs/ProjectEvaluation/caseflowportal.projects.v9.bin
+/CaseFlowPortal/.vs/ProjectEvaluation/caseflowportal.metadata.v9.bin
